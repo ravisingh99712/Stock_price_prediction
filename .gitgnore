@@ -1,0 +1,16 @@
+# Trained model files (auto-generated, large size)
+models/
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
